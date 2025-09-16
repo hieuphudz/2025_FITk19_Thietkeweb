@@ -1,0 +1,111 @@
+<head><!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài Tập 03 - Bảng điểm</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+        th, td {
+            border: 1px solid black;
+            text-align: center;
+            padding: 6px;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        .bold {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h2>BẢNG ĐIỂM SINH VIÊN</h2>
+    <table>
+        <tr>
+            <th rowspan="2">Student</th>
+            <th colspan="4">Exam</th>
+            <th colspan="4">2nd Exam</th>
+            <th colspan="2">Final Grade</th>
+        </tr>
+        <tr>
+            <th>Q1</th>
+            <th>Q2</th>
+            <th>Q3</th>
+            <th>Grade</th>
+            <th>Q1</th>
+            <th>Q2</th>
+            <th>Q3</th>
+            <th>Grade</th>
+            <th>NR</th>
+            <th>R</th>
+        </tr>
+        <tr>
+            <td class="bold">Code</td>
+            <td class="bold">Name</td>
+            <td>8</td>
+            <td>7</td>
+            <td>5</td>
+            <td></td>
+            <td>6</td>
+            <td>7</td>
+            <td>8</td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>80549061</td>
+            <td>John</td>
+            <td>70%</td>
+            <td>100%</td>
+            <td>100%</td>
+            <td>17.6</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>17.6</td>
+            <td>18</td>
+        </tr>
+        <tr>
+            <td>80549062</td>
+            <td>Mary</td>
+            <td>10%</td>
+            <td>50%</td>
+            <td>50%</td>
+            <td>6.8</td>
+            <td>100%</td>
+            <td>100%</td>
+            <td>50%</td>
+            <td>16.5</td>
+            <td>16.5</td>
+            <td>17</td>
+        </tr>
+        <tr>
+            <td>80549063</td>
+            <td>Claire</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>50%</td>
+            <td>50%</td>
+            <td>50%</td>
+            <td>10.0</td>
+            <td>10.0</td>
+            <td>10</td>
+        </tr>
+    </table>
+</body>
+</html>
+    <meta charset="UTF-8">
+    <title>FITK19 Web Demo</title>
+</head>
+<body>
+    <h1>Xin chào nhóm FITK19!</h1>
+    <p>Đây là trang web đầu tiên chạy bằng GitHub Pages 🚀</p>
+</body>
+</html>
